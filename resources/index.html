@@ -1,0 +1,23 @@
+<!doctype html>
+<html>
+  <head>
+    <title>{{.title}}</title>
+    <link rel="icon" type="image/png" href="{{.base}}/favicon.png">
+    <link rel="stylesheet" href="{{.base}}/css/index.css" />
+    <link rel="stylesheet" href="{{.base}}/css/xterm.css" />
+    <link rel="stylesheet" href="{{.base}}/css/xterm_customize.css" />
+  </head>
+  <body>
+    <div id="terminal"></div>
+    <script src="{{.base}}/auth_token.js"></script>
+    <script src="{{.base}}/config.js"></script>
+    <script src="{{.base}}/js/gotty-bundle.js"></script>
+  </body>
+  <script>
+    window.onbeforeunload = function (e) {
+        e = e || window.event;
+        if (e) {e.returnValue = '?';}
+        return '?';
+    };
+  </script>
+</html>
